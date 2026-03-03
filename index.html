@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classic Snake</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="sparkle-layer" data-sparkle-layer aria-hidden="true"></div>
+    <main class="app">
+      <div class="bg-snakes" aria-hidden="true"></div>
+      <header class="topbar">
+        <h1 class="title">Snake</h1>
+        <label class="theme-switch">
+          <span>Classic</span>
+          <input type="checkbox" data-theme-toggle aria-label="Toggle Reputation theme" />
+          <span class="switch-track" aria-hidden="true"></span>
+          <span>Reputation</span>
+        </label>
+      </header>
+      <p class="meta">Use Arrow keys or WASD. Space toggles pause.</p>
+      <div class="hud">
+        <div>Score: <strong data-score>0</strong></div>
+        <div>High score: <strong data-high-score>0</strong></div>
+        <div>Status: <strong data-status>Ready</strong></div>
+      </div>
+      <div class="board-wrap">
+        <section class="game" data-grid aria-label="Snake board"></section>
+        <button type="button" class="start-btn" data-start>Are you ready for it?</button>
+      </div>
+      <div class="controls">
+        <label class="theme-switch rep-only speed-switch">
+          <span>Delicate</span>
+          <input type="checkbox" data-speed-toggle aria-label="Toggle speed mode" />
+          <span class="switch-track" aria-hidden="true"></span>
+          <span>Getaway Car</span>
+        </label>
+        <button type="button" data-pause>Pause</button>
+        <button type="button" data-restart>Restart</button>
+        <div class="pad" aria-label="Touch controls">
+          <button type="button" data-direction="UP">Up</button>
+          <button type="button" data-direction="LEFT">Left</button>
+          <button type="button" data-direction="DOWN">Down</button>
+          <button type="button" data-direction="RIGHT">Right</button>
+        </div>
+      </div>
+      <section class="end-panel rep-only hidden" data-end-panel aria-live="polite">
+        <button type="button" class="end-panel-close" data-end-close aria-label="Close End Game popup">x</button>
+        <h2>End Game</h2>
+        <p>Score: <strong data-end-score>0</strong></p>
+        <p>High score: <strong data-end-high-score>0</strong></p>
+      </section>
+    </main>
+    <script type="module" src="./src/game.js"></script>
+  </body>
+</html>
